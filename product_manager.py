@@ -11,3 +11,5 @@ class ProductManager:
     
     def valoare_totala(self):
         return sum(p.pret * p.cantitate for p in self.produse)
+    def sterge_produs(self, nume):
+    self.produse = [p for p in self.produse if p.nume != nume]
