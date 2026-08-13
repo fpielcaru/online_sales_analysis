@@ -1,13 +1,13 @@
 # Online Sales Analysis
 
-## Clase:
-- **Product** - gestioneaza produsele
-- **ProductManager** - gestioneaza stocul
-- **Cart** - gestioneaza cosul de cumparaturi
+## Classes:
+- **Product** - manages products
+- **ProductManager** - manages stock
+- **Cart** - manages the shopping cart
 
-## Functionalitati:
-- Adaugare produse
-- Stergere produse
-- Calcul valoare inventar
-- Adaugare in cos
-- Calcul total plata
+## Features:
+- Add products
+- Remove products
+- Calculate inventory value
+- Add items to cart
+- Calculate total payment
